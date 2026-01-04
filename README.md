@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/finlity-logo.png" alt="Finlity Logo" width="120" height="120">
+  <img src="images/finlity-logo-medium.png" alt="Finlity Logo" width="200" height="200">
 </p>
 
 <h1 align="center">Vanguard CSV Importer</h1>
